@@ -6,3 +6,5 @@
 [OOSD_Who_Does_What.pdf](https://github.com/user-attachments/files/35967089/OOSD_Who_Does_What.pdf)
 
 [OOSD Project Task.pdf](https://github.com/user-attachments/files/35967088/OOSD.Project.Task.pdf)
+
+[Assignment-OOSE-G01(109131, 110315, 111719, 111837).pdf](https://github.com/user-attachments/files/35967187/Assignment-OOSE-G01.109131.110315.111719.111837.pdf)
