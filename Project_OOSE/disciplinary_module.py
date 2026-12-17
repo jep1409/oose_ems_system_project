@@ -94,7 +94,7 @@ class DisciplinarySecurityManager(Manager):
             print("[3] Remove Incident Log (Delete)")
             print("[4] Verify Employee Security Access (Check)")
             print("[5] View All Disciplinary Incident Logs (View)")
-            print("[0] Back to Main Menu")
+            print("[0] Back")
             print("=====================================================")
             
             choice = input("Enter your choice (0-5): ")
